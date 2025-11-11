@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma migrate:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(nul)",
+      "Bash(dir /B /S \"D:\\Backend Development\\thesis_project\\scheduler\\src\")",
+      "Bash(dir:*)",
+      "Bash(tasklist:*)",
+      "Bash(psql:*)",
+      "Bash(npx prisma db push:*)",
+      "Bash(npx prisma generate:*)",
+      "Bash(yarn dev)",
+      "Bash(cat:*)",
+      "Bash(node clearTokens.js:*)",
+      "Bash(del:*)",
+      "Bash(echo $Env:SECRET_KEY)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
